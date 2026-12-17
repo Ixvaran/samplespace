@@ -78,7 +78,7 @@ node scripts/check-browser.mjs
 
 ## Deployment (GitHub & Vercel)
 
-Proyek ini terhubung langsung ke Vercel melalui repository GitHub **private**. Setiap `push` ke branch `main` akan memicu deployment production otomatis.
+Proyek ini terhubung langsung ke Vercel melalui repository GitHub. Setiap `push` ke branch `main` akan memicu deployment production otomatis ke https://samplespace-seven.vercel.app.
 
 - **Framework Preset:** Vite
 - **Install Command:** `npm ci`
@@ -88,7 +88,7 @@ Proyek ini terhubung langsung ke Vercel melalui repository GitHub **private**. S
 
 ## Catatan Privasi & Hak Cipta
 
-- Aplikasi ini dibuat untuk **penggunaan belajar pribadi**. Pembahasan soal disusun sebagai bahan belajar, bukan kunci jawaban resmi.
-- Folder `src/papers/` (scan naskah), `dist/`, `web-dist/`, `.env*`, `.vercel/`, `.qa/`, dan `GEMINI.md` dikecualikan dari Git melalui `.gitignore`.
-- Build web tidak menyertakan gambar scan naskah, namun teks adaptasi soal, materi, dan pembahasan tetap dikirim ke browser. **Repository GitHub yang private tidak otomatis membatasi akses URL production Vercel** — aktifkan *Vercel Deployment Protection* bila ingin membatasi akses hanya untuk akun Anda.
+- Aplikasi ini dibuat untuk **keperluan belajar mandiri**. Pembahasan soal disusun sebagai bahan belajar, bukan kunci jawaban resmi.
+- Folder `src/papers/` (scan naskah), `dist/`, `web-dist/`, `.env*`, `.vercel/`, `.qa/`, `Samplespace.png`, dan `GEMINI.md` dikecualikan dari Git melalui `.gitignore`.
+- Build web tidak menyertakan gambar scan naskah, namun teks adaptasi soal, materi, dan pembahasan tetap dikirim ke browser. Jika suatu saat ingin membatasi akses URL production hanya untuk pemilik akun, aktifkan *Vercel Deployment Protection* (**All Deployments**) di pengaturan proyek Vercel.
 - Data progres belajar disimpan lokal di browser (`localStorage`) dan tidak disinkronkan antarperangkat.
