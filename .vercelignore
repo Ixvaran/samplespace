@@ -1,0 +1,10 @@
+dist/
+web-dist/
+src/papers/
+.qa/
+.vercel/
+.env*
+.DS_Store
+node_modules/
+Samplespace.png
+GEMINI.md
